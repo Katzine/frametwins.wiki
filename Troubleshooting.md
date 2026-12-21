@@ -18,6 +18,10 @@ Check the reported match range and play the corresponding section in each video.
 
 Existing results belong to the previous scan selection. Scan the new selection or restore the original folders and subfolder setting. If a file changed or was locked, close any player using it and scan again.
 
+## Windows could not recycle a video or folder
+
+Check Recycle Bin properties for the drive containing the item. FrameTwins checks that recycling is enabled, the drive is local and fixed, and Windows reports enough available capacity. Network paths, links, read-only items and drives without a verifiable limit may be skipped. FrameTwins never retries a failed recycle request as a permanent deletion. For skipped folders, open **Notes** in the empty-folder window.
+
 ## Where can I get help?
 
 Ask a question in [Discussions](https://github.com/Katzine/frametwins/discussions/categories/q-a) or [report a reproducible bug](https://github.com/Katzine/frametwins/issues/new/choose). Include your app version, Windows version and any relevant error text. Remove personal paths, names and previews first. Never repeat a destructive action on important files just to submit a report.

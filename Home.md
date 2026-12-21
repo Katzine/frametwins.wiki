@@ -10,7 +10,7 @@ FrameTwins is a Windows app for comparing videos across folders and drives. It l
 - [Reviewing matches](https://github.com/Katzine/frametwins/wiki/Reviewing-matches) explains shared footage, ranking copies and permanent deletion.
 - [Troubleshooting](https://github.com/Katzine/frametwins/wiki/Troubleshooting) covers missing previews, unexpected matches and scan notes.
 
-**Before removing files**, play both versions and check the full paths. Deletion bypasses the Recycle Bin. Leave **Confirm deletions** on while you get familiar with the app.
+**Before removing files**, play both versions and check the full paths. Check **Use Recycle Bin** and **Confirm deletions** above Dark mode. Turning off the first switch makes deletions permanent.
 
 ## Community
 

@@ -20,13 +20,16 @@ When length is a priority, videos up to one second shorter than the longest rema
 
 ## Remove files carefully
 
-**Deletion is permanent and skips the Recycle Bin.** The **Confirm deletions** switch above **Dark mode** is on by default. When turned off, the following actions can take effect immediately, including those involving choices saved elsewhere.
+Two switches above **Dark mode** apply to videos, groups and empty folders. FrameTwins remembers both.
+
+- **Use Recycle Bin** sends items to the Windows Recycle Bin. Turning it off deletes them permanently. Check the setting when upgrading because earlier profiles keep permanent deletion selected.
+- **Confirm deletions** lets you check the file paths first. Turning it off makes the following actions immediate, including those involving choices saved elsewhere.
 
 | Action | What it removes |
 | --- | --- |
-| Delete on a video card | Only the file on that card |
-| Delete other files permanently | All the files under Compare with in this group |
-| Delete entire group | All files in the group, including To keep |
+| Recycle or delete on a video card | Only the file on that card |
+| Recycle or delete other files | All the files under Compare with in this group |
+| Recycle or delete entire group | All files in the group, including To keep |
 | Remove selected empty folders | The selected empty directories after the app rechecks them |
 
 A deleted video disappears from every group in which it appeared. If you are uncertain, leave the files in place or move a copy into a review folder on the same drive.

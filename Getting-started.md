@@ -19,16 +19,18 @@ If `ffmpeg.exe` and `ffprobe.exe` are already on PATH, restart FrameTwins. Other
 FrameTwins/
   FrameTwins.exe
   FrameTwins.exe.config
-  Duplicate.Match.dll
-  Duplicate.Metadata.exe
-  Duplicate.Simd.dll
+  FrameTwins.Match.dll
+  FrameTwins.Metadata.exe
+  FrameTwins.Simd.dll
   tools/
     ffmpeg.exe
     ffprobe.exe
 ```
 
-## Upgrading from version 1.50
+## Upgrading from an earlier version
 
-Close the old app and extract the new release into its own folder. Launch **FrameTwins.exe**. The app uses the same local settings and cache directory as the previous release. Your saved choices and ignored pairs carry over. Update any custom shortcuts to the new executable.
+Close the old app and extract the new release into its own folder. Launch **FrameTwins.exe**. FrameTwins migrates earlier settings and cached comparisons to `%LOCALAPPDATA%\FrameTwins` when that directory is available. Your saved choices and ignored pairs carry over. A scan may refresh cached results when the program version changes. Update any custom shortcuts to the new executable.
+
+**Check the deletion settings after upgrading.** Earlier profiles keep permanent deletion selected. Turn on **Use Recycle Bin** to change the destination. Both **Use Recycle Bin** and **Confirm deletions** are on for new installations.
 
 Continue to [Reviewing matches](Reviewing-matches).
