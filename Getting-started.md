@@ -4,14 +4,14 @@
 
 ## Install the portable app
 
-1. On the [Releases page](https://github.com/Katzine/frametwins/releases/latest), choose the Windows x64 ZIP. The two archives labeled **Source code** are for building the app yourself.
+1. On the [Releases page](https://github.com/Katzine/frametwins/releases/latest), choose **With FFmpeg** for previews, visual matching and clip detection out of the box. Choose **Without FFmpeg** if you already have the tools or only need exact copies and empty folders. The two archives labeled **Source code** are for building the app yourself.
 2. Extract the entire ZIP into a folder. Keep all the application files together. FrameTwins needs 64-bit Windows and .NET Framework 4.8.
-3. For picture matching, follow the FFmpeg steps below. Exact copies can be found without FFmpeg.
+3. The larger ZIP includes FFmpeg and ffprobe in the `tools` folder. If you chose the smaller ZIP and want picture matching, follow the steps below.
 4. Open **FrameTwins.exe**. Add or drag in one or more folders, check **Include subfolders** and select **Find duplicate videos**.
 
-The app is unsigned. Check the published SHA-256 or [inspect and build the source](https://github.com/Katzine/frametwins#build-from-source). Leave Windows security protections in place.
+Both editions are unsigned. [Check the SHA-256 for your ZIP](https://github.com/Katzine/frametwins#verify-the-download) or [inspect and build the source](https://github.com/Katzine/frametwins#build-from-source). Leave Windows security protections in place.
 
-## Enable visual matches and previews
+## Add FFmpeg to the smaller ZIP
 
 If `ffmpeg.exe` and `ffprobe.exe` are already on PATH, restart FrameTwins. Otherwise, get a Windows build from the [FFmpeg download page](https://ffmpeg.org/download.html#build-windows). Create a folder named `tools` next to the app, then copy the contents of the FFmpeg build’s `bin` folder into it, including any DLLs.
 
