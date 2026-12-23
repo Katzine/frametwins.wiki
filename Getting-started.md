@@ -22,13 +22,13 @@ FrameTwins/
   FrameTwins.Match.dll
   FrameTwins.Metadata.exe
   FrameTwins.Simd.dll
-  FrameTwins.Validate.exe
+  FrameTwins.Validate2.exe
   tools/
     ffmpeg.exe
     ffprobe.exe
 ```
 
-Keep the app and its helper files together. Hardware decoding depends on your FFmpeg build and graphics driver. FrameTwins can scan using the CPU alone.
+Keep the app and its helper files together. Hardware decoding for eligible H.264 and HEVC videos up to two hours long depends on your FFmpeg build and graphics driver. FrameTwins can scan using the CPU alone.
 
 ## Upgrading from an earlier version
 
