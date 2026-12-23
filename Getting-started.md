@@ -22,15 +22,18 @@ FrameTwins/
   FrameTwins.Match.dll
   FrameTwins.Metadata.exe
   FrameTwins.Simd.dll
+  FrameTwins.Validate.exe
   tools/
     ffmpeg.exe
     ffprobe.exe
 ```
 
+Keep the app and its helper files together. Hardware decoding depends on your FFmpeg build and graphics driver. FrameTwins can scan using the CPU alone.
+
 ## Upgrading from an earlier version
 
-Close the old app and extract the new release into its own folder. Launch **FrameTwins.exe**. FrameTwins migrates earlier settings and cached comparisons to `%LOCALAPPDATA%\FrameTwins` when that directory is available. Your saved choices and ignored pairs carry over. A scan may refresh cached results when the program version changes. Update any custom shortcuts to the new executable.
+Close the old app and extract the new release into its own folder. If you are upgrading from 1.52, leave the old folder and its media tools in place through the first scan. Launch **FrameTwins.exe** in the new folder. FrameTwins migrates earlier settings and cached comparisons to `%LOCALAPPDATA%\FrameTwins` when that directory is available. Your saved choices and ignored pairs carry over. A scan may refresh cached results when the program version changes. Update any custom shortcuts to the new executable.
 
-**Check the deletion settings after upgrading.** Earlier profiles keep permanent deletion selected. Turn on **Use Recycle Bin** to change the destination. Both **Use Recycle Bin** and **Confirm deletions** are on for new installations.
+**Check the deletion settings after upgrading.** Existing profiles retain their previous choice, which may be permanent deletion. Turn on **Use Recycle Bin** to change the destination. Both **Use Recycle Bin** and **Confirm deletions** are on for new installations.
 
 Continue to [Reviewing matches](Reviewing-matches).
